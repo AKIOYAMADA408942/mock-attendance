@@ -48,7 +48,7 @@ MAIL_USERNAME=
 MAIL_PASSWORD=  
 MAIL_ENCRYPTION=  
 
-下記欄は適当な値(メールアドレス)を入れて設定をしてください.
+下記欄は適当な値(メールアドレス)を入れて設定をしてください  
 MAIL_FROM_ADDRESS=
 
 ### 1.4 PHPUnit
