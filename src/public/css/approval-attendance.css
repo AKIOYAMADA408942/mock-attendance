@@ -63,8 +63,14 @@
     font-weight: bold;
 }
 
-.button-wrapper{
+.button-wrapper {
     text-align: right;
+}
+
+.approval-description {
+    text-align: right;
+    font-size: 20px;
+    color: red;
 }
 
 .approval {

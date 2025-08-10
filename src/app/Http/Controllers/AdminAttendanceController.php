@@ -208,17 +208,16 @@ class AdminAttendanceController extends Controller
                 'date' => $request->date,
                 'work_start' => $request->work_start,
                 'work_end' => $request->work_end,
-                'resting_time' => '',
-                'remark' => $request->remark,
+                'resting_time' => null,
             ]);
         } else {
             $attendance = Attendance::find($request->attendance_id);
 
             $attendance->work_start = $request->work_start;
             $attendance->work_end = $request->work_end;
-            $attendance->remark = $request->remark;
-            $attendance->update();
         }
+        $attendance->remark = $request->remark;
+        $attendance->update();
 
         //新規休憩レコードの登録
         $new_rest = $request->input('new_rest');

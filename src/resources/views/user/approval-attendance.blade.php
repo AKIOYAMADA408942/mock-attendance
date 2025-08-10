@@ -48,9 +48,9 @@
             </table>
         </div>
         @if($attendance['approval'] !== null)
-            <p class="approval"> 承認済みです。</p>
+            <p class="approval-description"> 承認済みです。</p>
         @else
-            <p class="approval"> * 承認待ちのため修正できません。</p>
+            <p class="approval-description"> * 承認待ちのため修正できません。</p>
         @endif
     </div>
 </div>

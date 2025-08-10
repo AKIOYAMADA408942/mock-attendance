@@ -8,9 +8,9 @@ Coachtech模擬案件用の勤怠アプリです。
 ### 1.1 Dockerビルド
     1.コマンドラインにてディレクトリを指定およびDockerDesktopを立ち上げる。
     2.リポジトリをクローンする。  
-        git clone git@github.com:AKIOYAMADA408942/mock-attendance-app.git
+        git clone git@github.com:AKIOYAMADA408942/mock-attendance.git
     3.ディレクトリに移動
-        cd　attendance  
+        cd　mock-attendance  
     4.コンテナの生成および起動  
         docker compose up -d --build  
 
@@ -48,7 +48,11 @@ MAIL_USERNAME=
 MAIL_PASSWORD=  
 MAIL_ENCRYPTION=  
 
+下記欄は適当な値(メールアドレス)を入れて設定をしてください.
+MAIL_FROM_ADDRESS=
+
 ### 1.4 PHPUnit
+1.3のメール認証の設定を.env.testingファイルも同様に上書きします。  
 テスト用のデータベースの作成および設定をします。  
 1.mysql コンテナ上でrootユーザーでログイン  
 
@@ -94,7 +98,7 @@ password: password
   
 管理者アカウント1  
 email: admin@example.com  
-password: passwrd
+password: password
 
 管理者用ログインURL: http://localhost/admin/login
 
@@ -212,7 +216,8 @@ Mailtrap
 |                                | created_at                | timestamp       |             |            |          |                            |
 |                                | updated_at                | timestamp       |             |            |          |                            |
 ## 6 URL
-* 開発環境  一般ユーザー  http://localhost/login
-*         管理者ユーザー　http://localhost/admin/login
-* phpMyAdmin http://localhost:8080/
-* Mailtrap https://mailtrap.io/ja 
+* 開発環境  
+* 一般ユーザー  http://localhost/login  
+* 管理者ユーザー　http://localhost/admin/login  
+* phpMyAdmin http://localhost:8080/  
+* Mailtrap https://mailtrap.io/ja  
