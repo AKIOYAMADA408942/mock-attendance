@@ -1,0 +1,32 @@
+.mail-wrapper{
+    text-align: center;
+}
+.mail-description {
+    margin-top: 80px;
+    margin-bottom: 60px;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.mail-link {
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #D9D9D9;
+}
+
+.form-resend {
+    margin: 40px 0px;
+}
+
+.resend__button {
+    color: #0073CC;
+    font-size: 20px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
